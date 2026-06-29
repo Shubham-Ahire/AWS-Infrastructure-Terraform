@@ -208,6 +208,12 @@ After deployment, verify the resources in AWS Console:
 
 You can also verify using AWS CLI.
 
+<img width="1907" height="743" alt="image" src="https://github.com/user-attachments/assets/40f5b327-82ad-4bf4-bce1-1b12bae565bb" />
+
+<img width="1919" height="686" alt="image" src="https://github.com/user-attachments/assets/da98aa01-639a-443b-8352-53fb8a0eb5b1" />
+
+<img width="1547" height="740" alt="image" src="https://github.com/user-attachments/assets/08c94010-a726-40a2-a943-0d9594598a49" />
+
 ---
 
 ## Destroy Infrastructure
